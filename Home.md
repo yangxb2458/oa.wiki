@@ -10,11 +10,16 @@ mvn install lib/目录中的jar 文件
 
 mvn  install:install-file  -DgroupId=cyunsoft.bean  -DartifactId=cyunsoft-bean  -Dversion=0.0.1-SNAPSHOT  -Dpackaging=jar  -Dfile=E:/ideaWorkSpace/oa/lib/cyunsoft-bean-0.0.1-SNAPSHOT.jar
 
+
 mvn  install:install-file  -DgroupId=cyunsoft.bi  -DartifactId=cyunsoft-bi  -Dversion=0.0.1-SNAPSHOT  -Dpackaging=jar  -Dfile=E:/ideaWorkSpace/oa/lib/cyunsoft-bi-0.0.1-SNAPSHOT.jar
+
 
 mvn  install:install-file  -DgroupId=cyunsoft.common  -DartifactId=cyunsoft-common  -Dversion=0.0.1-SNAPSHOT  -Dpackaging=jar  -Dfile=E:/ideaWorkSpace/oa/lib/cyunsoft-common-0.0.1-SNAPSHOT.jar
 
+
 mvn  install:install-file  -DgroupId=cyunsoft.coreservice  -DartifactId=cyunsoft-coreservice  -Dversion=0.0.1-SNAPSHOT  -Dpackaging=jar  -Dfile=E:/ideaWorkSpace/oa/lib/cyunsoft-coreservice-0.0.1-SNAPSHOT.jar
+
+
 
 mvn  install:install-file  -DgroupId=cyunsoft.imservice  -DartifactId=cyunsoft-imservice  -Dversion=0.0.1-SNAPSHOT  -Dpackaging=jar  -Dfile=E:/ideaWorkSpace/oa/lib/cyunsoft-imservice-0.0.1-SNAPSHOT.jar
 
