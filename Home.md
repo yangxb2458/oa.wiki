@@ -1,4 +1,4 @@
-# ### **江苏稠云智能办公系统**
+#**江苏稠云智能办公系统**
 **介绍**
 
 本项目为90%开源项目，用户可以用户开发学习，用户可自主开发除工作流以外的业务系统。
@@ -64,7 +64,7 @@ WX：y1946098085
 
 项目都是晚上牺牲休息时间整理上传的，如果感觉我的付出对您有价值，就打赏点饮料和烟钱。 
  
-### # 欢迎关注全栈开发私房菜，每天进步一点点
+### 欢迎关注全栈开发私房菜，每天进步一点点
 
 ![二维码](https://mmbiz.qpic.cn/mmbiz_jpg/6Nme2xEYxU6TP2Dicn0XEibZgq4jBLYqm3Sb5qP9l4SicWry0LCibch9gkwZ8BMwzwEsgDE4HUicHve6QHAEKQNc5bg/640?wx_fmt=jpeg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
 
